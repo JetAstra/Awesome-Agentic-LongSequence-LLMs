@@ -1,25 +1,21 @@
 
-## Paper List
+## 📄 Paper List
 
-### Dataset
+### Datasets
 
-* **[Needle In A Haystack - Pressure Testing LLMs.](https://github.com/gkamradt/LLMTest_NeedleInAHaystack)** Greg Kamradt. 2023
-
-* **[RULER: What's the Real Context Size of Your Long-Context Language Models?.](https://arxiv.org/abs/2404.06654)** Cheng-Ping Hsieh, Simeng Sun, Samuel Kriman, Shantanu Acharya, Dima Rekesh, Fei Jia, Yang Zhang, Boris Ginsburg. arXiv preprint arXiv:2404.06654, 2024
-
-* **[Helmet: How to evaluate long-context language models effectively and thoroughly.](https://arxiv.org/abs/2410.02694)** Howard Yen, Tianyu Gao, Minmin Hou, Ke Ding, Daniel Fleischer, Peter Izsak, Moshe Wasserblat, Danqi Chen. arXiv preprint arXiv:2410.02694, 2024
-
-* **[LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks.](https://arxiv.org/abs/2412.15204)** Yushi Bai, Shangqing Tu, Jiajie Zhang, Hao Peng, Xiaozhi Wang, Xin Lv, Shulin Cao, Jiazheng Xu, Lei Hou, Yuxiao Dong, others. arXiv preprint arXiv:2412.15204, 2024
-
-
-* **[Longmemeval: Benchmarking chat assistants on long-term interactive memory.](https://arxiv.org/pdf/2410.10813)** Di Wu, Hongwei Wang, Wenhao Yu, Yuwei Zhang, Kai-Wei Chang, and Dong Yu. 
-arXiv preprint arXiv:2410.10813, 2024
-
-* **[Browsecomp-plus: A more fair and transparent evaluation benchmark of deep-research agent.](https://arxiv.org/pdf/2508.06600)** Zijian Chen, Xueguang Ma, Shengyao Zhuang, Ping Nie, Kai Zou, Andrew Liu, Joshua Green et al. arXiv preprint arXiv:2508.06600, 2025.
-
-* **[Oolong: Evaluating long context reasoning and aggregation capabilities.](https://arxiv.org/pdf/2511.02817)** Amanda Bertsch, Adithya Pratapa, Teruko Mitamura, Graham Neubig, and Matthew R. Gormley. arXiv preprint arXiv:2511.02817, 2025.
+| Date | Name | Title | Paper | Github |
+|:-:|:-:|:-|:-:|:-:|
+| 2025-11 | `Oolong` | Oolong: Evaluating long context reasoning and aggregation capabilities | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2511.02817) | [![GitHub Stars](https://img.shields.io/github/stars/abertsch72/oolong?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/abertsch72/oolong) |
+| 2025-08 | `Browsecomp-plus` | Browsecomp-plus: A more fair and transparent evaluation benchmark of deep-research agent | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2508.06600) | [![GitHub Stars](https://img.shields.io/github/stars/texttron/BrowseComp-Plus?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/texttron/BrowseComp-Plus) |
+| 2024-12 | `LongBench v2` | LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2412.15204) | [![GitHub Stars](https://img.shields.io/github/stars/THUDM/LongBench?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/THUDM/LongBench) |
+| 2024-10 | `Longmemeval` | Longmemeval: Benchmarking chat assistants on long-term interactive memory | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2410.10813) | [![GitHub Stars](https://img.shields.io/github/stars/xiaowu0162/LongMemEval?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/xiaowu0162/LongMemEval) |
+| 2024-10 | `Helmet` | Helmet: How to evaluate long-context language models effectively and thoroughly | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.02694) | [![GitHub Stars](https://img.shields.io/github/stars/princeton-nlp/HELMET?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/princeton-nlp/HELMET) |
+| 2024-04 | `RULER` | RULER: What's the Real Context Size of Your Long-Context Language Models? | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2404.06654) | [![GitHub Stars](https://img.shields.io/github/stars/hsiehjackson/RULER?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/hsiehjackson/RULER) |
+| 2024-02 | `InfiniteBench` | InfiniteBench: Extending Long Context Evaluation Beyond 100K Tokens | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2402.13718) | [![GitHub Stars](https://img.shields.io/github/stars/OpenBMB/InfiniteBench?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/OpenBMB/InfiniteBench) |
+| 2023-11 | `NIAH` | Needle In A Haystack - Pressure Testing LLMs | - | [![GitHub Stars](https://img.shields.io/github/stars/gkamradt/LLMTest_NeedleInAHaystack?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/gkamradt/LLMTest_NeedleInAHaystack) |
 
 
-<!-- ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=OpenMOSS/Thus-Spake-Long-Context-LLM&type=Date)](https://www.star-history.com/#OpenMOSS/Thus-Spake-Long-Context-LLM&Date) -->
+
+
+
