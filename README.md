@@ -15,7 +15,7 @@
 | 2023-11 | `NIAH` | Needle In A Haystack - Pressure Testing LLMs | - | [![GitHub Stars](https://img.shields.io/github/stars/gkamradt/LLMTest_NeedleInAHaystack?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/gkamradt/LLMTest_NeedleInAHaystack) |
 
 
-### Positional Encoding 
+### Positional Encoding (Limiting Position Information)
 
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
@@ -27,6 +27,24 @@
 | 2023-09 | `StreamingLLM` | Efficient Streaming Language Models with Attention Sinks | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2309.17453) | [![GitHub Stars](https://img.shields.io/github/stars/mit-han-lab/streaming-llm?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/mit-han-lab/streaming-llm) |
 | 2022-12 | `xPos` | A Length-Extrapolatable Transformer | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2212.10554) | [![GitHub Stars](https://img.shields.io/github/stars/microsoft/torchscale?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/microsoft/torchscale) |
 | 2021-08 | `ALiBi` | Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2108.12409) | [![GitHub Stars](https://img.shields.io/github/stars/ofirpress/attention_with_linear_biases?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/ofirpress/attention_with_linear_biases) |
+
+
+### Positional Encoding (Short-Context Collaboration)
+
+| Date | Name | Title | Paper | Github |
+|:-:|:-:|:-|:-:|:-:|
+| 2022-12 | `PCW` | Parallel Context Windows for Large Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2212.10947) | [![GitHub Stars](https://img.shields.io/github/stars/ai21labs/parallel-context-windows?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/ai21labs/parallel-context-windows) |
+| 2024-05 | `XL3M` | XL3M: A Training-free Framework for LLM Length Extension Based on Segment-wise Inference| [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.17755) | - |
+
+
+
+### Positional Encoding (Position Interpolation)
+| Date | Name | Title | Paper | Github |
+|:-:|:-:|:-|:-:|:-:|
+| 2023-06 | `LinearPI` | Extending Context Window via Positional Interpolation | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/pdf/2306.15595) | [![GitHub Stars](https://img.shields.io/github/stars/Math1019/Extend_Context_Window_Position_Interpolation?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Math1019/Extend_Context_Window_Position_Interpolation) |
+| 2023-08 | `Giraffe` | Giraffe: Adventures in Expanding Context Lengths in LLMs | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2308.10882) | [![GitHub Stars](https://img.shields.io/github/stars/abacusai/Long-Context?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/abacusai/Long-Context) |
+| 2023-09 | `YaRN` | YaRN: Efficient Context Window Extension of Large Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2309.00071) | [![GitHub Stars](https://img.shields.io/github/stars/jquesnelle/yarn?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/jquesnelle/yarn) |
+
 
 
 ### Summarization
@@ -50,11 +68,12 @@
 | Date | Name | Title | Paper | Github |
 |:-:|:-:|:-|:-:|:-:|
 | 2025-12 | `RLM` | Recursive Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2512.24601) | [![GitHub Stars](https://img.shields.io/github/stars/alexzhang13/rlm?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/alexzhang13/rlm) |
+| 2025-12 | `FoldAgent` | Scaling Long-Horizon LLM Agent via Context-Folding | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2510.11967) | [![GitHub Stars](https://img.shields.io/github/stars/sunnweiwei/FoldAgent?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/sunnweiwei/FoldAgent) |
 | 2025-04 | `DisCIPL` | Self-Steering Language Models | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2504.07081) | [![GitHub Stars](https://img.shields.io/github/stars/gabegrand/self-steering?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/gabegrand/self-steering) |
 | 2024-08 | `ReDel` | ReDel: A Toolkit for LLM-Powered Recursive Multi-Agent Systems | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2408.02248) | [![GitHub Stars](https://img.shields.io/github/stars/zhudotexe/redel?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/zhudotexe/redel) |
 | 2024-05 | `THREAD` | THREAD: Thinking Deeper with Recursive Spawning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2405.17402) | [![GitHub Stars](https://img.shields.io/github/stars/philipmit/thread?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/philipmit/thread) |
 | 2024-04 | `ViperGPT` | ViperGPT: Visual Inference via Python Execution for Reasoning | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2303.08128) | [![GitHub Stars](https://img.shields.io/github/stars/cvlab-columbia/viper?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/cvlab-columbia/viper) |
-
+| 2024-02 | `LongAgent` | LongAgent: Scaling Language Models to 128k Context through Multi-Agent Collaboration | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2402.11550) |[![GitHub Stars](https://img.shields.io/github/stars/vyomakesh09/longagent?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/vyomakesh09/longagent)  |
 
 ### Others
 | Date | Name | Title | Paper | Github |
