@@ -242,6 +242,7 @@
 | 2024-09 | `PerceptionCompressor` | Perception Compressor: A Training-Free Prompt Compression Method in Long Context Scenarios | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2409.19272) | [![GitHub Stars](https://img.shields.io/github/stars/Twilightaaa/PerceptionCompressor?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/Twilightaaa/PerceptionCompressor) |
 | 2024-10 | `Selection-p` | Selection-p: Self-Supervised Task-Agnostic Prompt Compression for Faithfulness and Transferability | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2410.11786) | [![GitHub Stars](https://img.shields.io/github/stars/TTChungC/Selection-p?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/TTChungC/Selection-p) | 
 | 2025-01 | `LCvsRAG` | Long Context vs. RAG for LLMs: An Evaluation and Revisits | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2501.01880) | [![GitHub Stars](https://img.shields.io/github/stars/lixinze777/LC_VS_RAG?style=for-the-badge&logo=github&label=GitHub&color=black)](https://github.com/lixinze777/LC_VS_RAG) |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [ReMynd](https://remyndai.com) | - | - | - |
 
 
 
